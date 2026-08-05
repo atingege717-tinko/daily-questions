@@ -1,0 +1,17 @@
+{
+  "name": "daily-questions docs",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "docs",
+      "command": "npm run docs",
+      "description": "Docsify live preview of the Markdown docs at http://localhost:3000"
+    }
+  ],
+  "ports": [
+    {
+      "name": "docs",
+      "port": 3000
+    }
+  ]
+}

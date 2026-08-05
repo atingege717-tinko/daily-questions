@@ -1,0 +1,16 @@
+{
+  "name": "daily-questions",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI 调研与日常问题沉淀文档站",
+  "scripts": {
+    "lint": "markdownlint-cli2 \"**/*.md\"",
+    "docs": "docsify serve . --port 3000",
+    "serve": "docsify serve . --port 3000"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "docsify-cli": "^5.0.0",
+    "markdownlint-cli2": "^0.23.2"
+  }
+}

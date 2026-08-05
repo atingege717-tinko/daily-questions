@@ -1,0 +1,20 @@
+{
+  // Lint rules for the docs in this repository.
+  "config": {
+    "default": true,
+    // Chinese prose and wide comparison tables exceed the default line width.
+    "MD013": false,
+    // Allow inline HTML where needed inside docs.
+    "MD033": false,
+    // Allow duplicate sibling headings (e.g. repeated section labels).
+    "MD024": { "siblings_only": true },
+    // Keep the existing compact table style (no enforced pipe padding).
+    "MD060": false
+  },
+  "ignores": [
+    "node_modules/**",
+    "_sidebar.md",
+    "_navbar.md",
+    "_coverpage.md"
+  ]
+}
